@@ -35,7 +35,7 @@
     "yaml": "2.9.0",
     "marked": "16.3.0",
     "zod": "^4.4.3",
-    "ws": "8.21.3",
+    "ws": "8.23.0",
     "schemastery": "3.18.0",
     "dsh-mnemon": "0.5.15",
     "dsh-mnemon-source-runtime": "0.5.9",
